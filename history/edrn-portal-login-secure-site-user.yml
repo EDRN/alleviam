@@ -1,7 +1,7 @@
 url: https://edrn.cancer.gov/authentication-test
-status: up
-code: 200
-responseTime: 1513
-lastUpdated: 2026-12-11T11:52:42.726Z
+status: down
+code: 401
+responseTime: 972
+lastUpdated: 2026-12-11T19:18:13.859Z
 startTime: 2023-02-23T20:27:35.000Z
 generator: Upptime <https://github.com/upptime/upptime>
