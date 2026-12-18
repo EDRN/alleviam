@@ -4,19 +4,18 @@
     "url": "https://edrn-labcas.jpl.nasa.gov/biokey/",
     "icon": "https://icons.duckduckgo.com/ip3/edrn-labcas.jpl.nasa.gov.ico",
     "slug": "biokey",
-    "status": "down",
-    "uptime": "92.54%",
-    "uptimeDay": "99.97%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "72.40%",
-    "uptimeYear": "88.12%",
-    "time": 225,
-    "timeDay": 184,
-    "timeWeek": 202,
+    "status": "up",
+    "uptime": "92.52%",
+    "uptimeDay": "86.81%",
+    "uptimeWeek": "98.12%",
+    "uptimeMonth": "71.96%",
+    "uptimeYear": "88.08%",
+    "time": 224,
+    "timeDay": 186,
+    "timeWeek": 200,
     "timeMonth": 196,
     "timeYear": 214,
     "dailyMinutesDown": {
-      "2025-12-18": 7,
       "2026-01-15": 20,
       "2026-01-22": 64,
       "2026-01-29": 22,
@@ -112,7 +111,8 @@
       "2026-11-28": 1440,
       "2026-11-27": 1440,
       "2026-11-26": 250,
-      "2026-12-17": 0
+      "2026-12-18": 94,
+      "2026-12-17": 96
     }
   },
   {
@@ -130,7 +130,7 @@
     "timeDay": 51,
     "timeWeek": 594,
     "timeMonth": 778,
-    "timeYear": 496,
+    "timeYear": 497,
     "dailyMinutesDown": {
       "2026-03-08": 37,
       "2026-06-06": 63
@@ -151,7 +151,7 @@
     "timeDay": 40,
     "timeWeek": 607,
     "timeMonth": 420,
-    "timeYear": 235,
+    "timeYear": 236,
     "dailyMinutesDown": {
       "2026-06-06": 58
     }
@@ -198,7 +198,7 @@
     "timeDay": 339,
     "timeWeek": 373,
     "timeMonth": 367,
-    "timeYear": 923,
+    "timeYear": 922,
     "dailyMinutesDown": {
       "2025-12-23": 23,
       "2025-12-25": 132,
@@ -383,7 +383,7 @@
     "timeDay": 1785,
     "timeWeek": 1401,
     "timeMonth": 2255,
-    "timeYear": 1459,
+    "timeYear": 1460,
     "dailyMinutesDown": {
       "2025-12-20": 273,
       "2026-01-19": 865,
@@ -470,7 +470,7 @@
     "timeDay": 502,
     "timeWeek": 261,
     "timeMonth": 602,
-    "timeYear": 305,
+    "timeYear": 306,
     "dailyMinutesDown": {
       "2025-12-23": 20,
       "2026-01-02": 17,
@@ -495,7 +495,7 @@
     "timeDay": 454,
     "timeWeek": 445,
     "timeMonth": 494,
-    "timeYear": 298,
+    "timeYear": 297,
     "dailyMinutesDown": {
       "2026-02-03": 866,
       "2026-06-20": 117,
@@ -517,7 +517,7 @@
     "timeDay": 339,
     "timeWeek": 204,
     "timeMonth": 268,
-    "timeYear": 212,
+    "timeYear": 213,
     "dailyMinutesDown": {
       "2026-02-03": 865,
       "2026-06-20": 117,
@@ -665,7 +665,7 @@
     "timeDay": 473,
     "timeWeek": 813,
     "timeMonth": 649,
-    "timeYear": 472,
+    "timeYear": 471,
     "dailyMinutesDown": {
       "2026-02-11": 57,
       "2026-04-10": 50,
