@@ -13,7 +13,7 @@
     "time": 224,
     "timeDay": 229,
     "timeWeek": 199,
-    "timeMonth": 201,
+    "timeMonth": 204,
     "timeYear": 214,
     "dailyMinutesDown": {
       "2026-01-15": 20,
@@ -129,7 +129,7 @@
     "time": 497,
     "timeDay": 407,
     "timeWeek": 673,
-    "timeMonth": 817,
+    "timeMonth": 840,
     "timeYear": 498,
     "dailyMinutesDown": {
       "2026-03-08": 37,
@@ -150,7 +150,7 @@
     "time": 203,
     "timeDay": 329,
     "timeWeek": 651,
-    "timeMonth": 452,
+    "timeMonth": 463,
     "timeYear": 238,
     "dailyMinutesDown": {
       "2026-06-06": 58
@@ -170,7 +170,7 @@
     "time": 422,
     "timeDay": 95,
     "timeWeek": 351,
-    "timeMonth": 317,
+    "timeMonth": 314,
     "timeYear": 325,
     "dailyMinutesDown": {
       "2025-12-23": 22,
@@ -197,7 +197,7 @@
     "time": 958,
     "timeDay": 407,
     "timeWeek": 374,
-    "timeMonth": 373,
+    "timeMonth": 376,
     "timeYear": 919,
     "dailyMinutesDown": {
       "2025-12-23": 23,
@@ -266,7 +266,7 @@
     "time": 451,
     "timeDay": 506,
     "timeWeek": 368,
-    "timeMonth": 734,
+    "timeMonth": 746,
     "timeYear": 435,
     "dailyMinutesDown": {
       "2026-05-11": 101,
@@ -320,7 +320,7 @@
     "time": 399,
     "timeDay": 398,
     "timeWeek": 384,
-    "timeMonth": 358,
+    "timeMonth": 364,
     "timeYear": 395,
     "dailyMinutesDown": {
       "2026-01-28": 30,
@@ -373,17 +373,17 @@
     "url": "https://edrn.cancer.gov/authentication-test",
     "icon": "https://icons.duckduckgo.com/ip3/edrn.cancer.gov.ico",
     "slug": "edrn-portal-login-secure-site-user",
-    "status": "up",
-    "uptime": "83.35%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "40.26%",
+    "status": "down",
+    "uptime": "83.70%",
+    "uptimeDay": "99.96%",
+    "uptimeWeek": "41.99%",
     "uptimeMonth": "84.00%",
     "uptimeYear": "85.84%",
-    "time": 1617,
-    "timeDay": 1120,
-    "timeWeek": 1371,
-    "timeMonth": 2217,
-    "timeYear": 1459,
+    "time": 1614,
+    "timeDay": 921,
+    "timeWeek": 1306,
+    "timeMonth": 2182,
+    "timeYear": 1458,
     "dailyMinutesDown": {
       "2025-12-20": 273,
       "2026-01-19": 865,
@@ -452,7 +452,8 @@
       "2026-12-14": 1440,
       "2026-12-13": 1440,
       "2026-12-12": 1440,
-      "2026-12-11": 282
+      "2026-12-11": 282,
+      "2026-12-19": 1
     }
   },
   {
@@ -469,7 +470,7 @@
     "time": 407,
     "timeDay": 93,
     "timeWeek": 245,
-    "timeMonth": 570,
+    "timeMonth": 571,
     "timeYear": 305,
     "dailyMinutesDown": {
       "2025-12-23": 20,
@@ -494,7 +495,7 @@
     "time": 514,
     "timeDay": 191,
     "timeWeek": 417,
-    "timeMonth": 477,
+    "timeMonth": 478,
     "timeYear": 296,
     "dailyMinutesDown": {
       "2026-02-03": 866,
@@ -516,7 +517,7 @@
     "time": 297,
     "timeDay": 98,
     "timeWeek": 195,
-    "timeMonth": 252,
+    "timeMonth": 248,
     "timeYear": 212,
     "dailyMinutesDown": {
       "2026-02-03": 865,
@@ -538,7 +539,7 @@
     "time": 239,
     "timeDay": 79,
     "timeWeek": 169,
-    "timeMonth": 305,
+    "timeMonth": 304,
     "timeYear": 180,
     "dailyMinutesDown": {
       "2026-06-30": 162
@@ -558,7 +559,7 @@
     "time": 208,
     "timeDay": 461,
     "timeWeek": 346,
-    "timeMonth": 348,
+    "timeMonth": 357,
     "timeYear": 245,
     "dailyMinutesDown": {
       "2026-06-04": 203,
@@ -610,7 +611,7 @@
     "time": 334,
     "timeDay": 325,
     "timeWeek": 284,
-    "timeMonth": 292,
+    "timeMonth": 296,
     "timeYear": 294,
     "dailyMinutesDown": {
       "2026-04-10": 51,
@@ -664,7 +665,7 @@
     "time": 514,
     "timeDay": 752,
     "timeWeek": 815,
-    "timeMonth": 677,
+    "timeMonth": 691,
     "timeYear": 473,
     "dailyMinutesDown": {
       "2026-02-11": 57,
@@ -718,7 +719,7 @@
     "time": 173,
     "timeDay": 76,
     "timeWeek": 128,
-    "timeMonth": 132,
+    "timeMonth": 131,
     "timeYear": 194,
     "dailyMinutesDown": {
       "2026-08-17": 47
