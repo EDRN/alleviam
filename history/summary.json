@@ -14,7 +14,7 @@
     "timeDay": 184,
     "timeWeek": 196,
     "timeMonth": 195,
-    "timeYear": 214,
+    "timeYear": 213,
     "dailyMinutesDown": {
       "2026-01-15": 20,
       "2026-01-22": 64,
@@ -171,7 +171,7 @@
     "timeDay": 245,
     "timeWeek": 198,
     "timeMonth": 310,
-    "timeYear": 324,
+    "timeYear": 325,
     "dailyMinutesDown": {
       "2025-12-23": 22,
       "2026-01-02": 21,
@@ -373,17 +373,17 @@
     "url": "https://edrn.cancer.gov/authentication-test",
     "icon": "https://icons.duckduckgo.com/ip3/edrn.cancer.gov.ico",
     "slug": "edrn-portal-login-secure-site-user",
-    "status": "down",
-    "uptime": "83.71%",
-    "uptimeDay": "99.96%",
-    "uptimeWeek": "74.68%",
-    "uptimeMonth": "84.28%",
-    "uptimeYear": "85.82%",
+    "status": "up",
+    "uptime": "83.70%",
+    "uptimeDay": "73.99%",
+    "uptimeWeek": "74.69%",
+    "uptimeMonth": "83.43%",
+    "uptimeYear": "85.75%",
     "time": 1607,
-    "timeDay": 1304,
-    "timeWeek": 1563,
-    "timeMonth": 1816,
-    "timeYear": 1423,
+    "timeDay": 1443,
+    "timeWeek": 1576,
+    "timeMonth": 1813,
+    "timeYear": 1425,
     "dailyMinutesDown": {
       "2026-01-19": 865,
       "2026-01-18": 1440,
@@ -453,7 +453,8 @@
       "2026-12-12": 1440,
       "2026-12-11": 282,
       "2026-12-19": 371,
-      "2026-12-21": 1
+      "2026-12-22": 105,
+      "2026-12-21": 270
     }
   },
   {
@@ -462,7 +463,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/edrn.cancer.gov.ico",
     "slug": "edrn-portal-biomarker",
     "status": "up",
-    "uptime": "99.01%",
+    "uptime": "99.02%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
@@ -540,7 +541,7 @@
     "timeDay": 201,
     "timeWeek": 164,
     "timeMonth": 301,
-    "timeYear": 180,
+    "timeYear": 181,
     "dailyMinutesDown": {
       "2026-06-30": 162
     }
@@ -560,7 +561,7 @@
     "timeDay": 333,
     "timeWeek": 358,
     "timeMonth": 357,
-    "timeYear": 246,
+    "timeYear": 247,
     "dailyMinutesDown": {
       "2026-06-04": 203,
       "2026-06-05": 139,
