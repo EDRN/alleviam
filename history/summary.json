@@ -12,7 +12,7 @@
     "uptimeYear": "88.08%",
     "time": 224,
     "timeDay": 229,
-    "timeWeek": 189,
+    "timeWeek": 197,
     "timeMonth": 196,
     "timeYear": 213,
     "dailyMinutesDown": {
@@ -128,7 +128,7 @@
     "uptimeYear": "99.98%",
     "time": 527,
     "timeDay": 2751,
-    "timeWeek": 2255,
+    "timeWeek": 2544,
     "timeMonth": 1335,
     "timeYear": 536,
     "dailyMinutesDown": {
@@ -149,7 +149,7 @@
     "uptimeYear": "99.99%",
     "time": 207,
     "timeDay": 1385,
-    "timeWeek": 498,
+    "timeWeek": 541,
     "timeMonth": 514,
     "timeYear": 245,
     "dailyMinutesDown": {
@@ -169,9 +169,9 @@
     "uptimeYear": "99.76%",
     "time": 370,
     "timeDay": 108,
-    "timeWeek": 258,
+    "timeWeek": 246,
     "timeMonth": 314,
-    "timeYear": 325,
+    "timeYear": 323,
     "dailyMinutesDown": {
       "2026-01-02": 21,
       "2026-02-03": 822,
@@ -195,7 +195,7 @@
     "uptimeYear": "98.47%",
     "time": 953,
     "timeDay": 521,
-    "timeWeek": 359,
+    "timeWeek": 370,
     "timeMonth": 371,
     "timeYear": 912,
     "dailyMinutesDown": {
@@ -263,7 +263,7 @@
     "uptimeYear": "99.37%",
     "time": 456,
     "timeDay": 1201,
-    "timeWeek": 804,
+    "timeWeek": 826,
     "timeMonth": 827,
     "timeYear": 442,
     "dailyMinutesDown": {
@@ -317,7 +317,7 @@
     "uptimeYear": "97.74%",
     "time": 398,
     "timeDay": 378,
-    "timeWeek": 342,
+    "timeWeek": 358,
     "timeMonth": 364,
     "timeYear": 394,
     "dailyMinutesDown": {
@@ -371,17 +371,17 @@
     "url": "https://edrn.cancer.gov/authentication-test",
     "icon": "https://icons.duckduckgo.com/ip3/edrn.cancer.gov.ico",
     "slug": "edrn-portal-login-secure-site-user",
-    "status": "down",
-    "uptime": "84.18%",
-    "uptimeDay": "99.96%",
-    "uptimeWeek": "92.18%",
-    "uptimeMonth": "83.43%",
-    "uptimeYear": "85.75%",
-    "time": 1606,
-    "timeDay": 1209,
-    "timeWeek": 1608,
-    "timeMonth": 1799,
-    "timeYear": 1426,
+    "status": "up",
+    "uptime": "84.16%",
+    "uptimeDay": "68.00%",
+    "uptimeWeek": "88.03%",
+    "uptimeMonth": "82.38%",
+    "uptimeYear": "85.66%",
+    "time": 1608,
+    "timeDay": 1683,
+    "timeWeek": 1574,
+    "timeMonth": 1821,
+    "timeYear": 1429,
     "dailyMinutesDown": {
       "2026-01-19": 865,
       "2026-01-18": 1440,
@@ -453,7 +453,7 @@
       "2026-12-19": 371,
       "2026-12-22": 105,
       "2026-12-21": 270,
-      "2026-12-23": 1
+      "2026-12-23": 461
     }
   },
   {
@@ -469,9 +469,9 @@
     "uptimeYear": "99.77%",
     "time": 408,
     "timeDay": 124,
-    "timeWeek": 281,
+    "timeWeek": 256,
     "timeMonth": 566,
-    "timeYear": 307,
+    "timeYear": 298,
     "dailyMinutesDown": {
       "2026-01-02": 17,
       "2026-02-03": 868,
@@ -493,7 +493,7 @@
     "uptimeYear": "99.78%",
     "time": 514,
     "timeDay": 352,
-    "timeWeek": 426,
+    "timeWeek": 432,
     "timeMonth": 494,
     "timeYear": 299,
     "dailyMinutesDown": {
@@ -515,7 +515,7 @@
     "uptimeYear": "99.78%",
     "time": 298,
     "timeDay": 126,
-    "timeWeek": 206,
+    "timeWeek": 193,
     "timeMonth": 243,
     "timeYear": 213,
     "dailyMinutesDown": {
@@ -537,7 +537,7 @@
     "uptimeYear": "99.97%",
     "time": 239,
     "timeDay": 128,
-    "timeWeek": 204,
+    "timeWeek": 194,
     "timeMonth": 305,
     "timeYear": 181,
     "dailyMinutesDown": {
@@ -557,7 +557,7 @@
     "uptimeYear": "99.53%",
     "time": 210,
     "timeDay": 415,
-    "timeWeek": 335,
+    "timeWeek": 359,
     "timeMonth": 360,
     "timeYear": 247,
     "dailyMinutesDown": {
@@ -609,7 +609,7 @@
     "uptimeYear": "99.32%",
     "time": 333,
     "timeDay": 316,
-    "timeWeek": 271,
+    "timeWeek": 284,
     "timeMonth": 294,
     "timeYear": 292,
     "dailyMinutesDown": {
@@ -663,7 +663,7 @@
     "uptimeYear": "99.67%",
     "time": 515,
     "timeDay": 675,
-    "timeWeek": 568,
+    "timeWeek": 602,
     "timeMonth": 700,
     "timeYear": 474,
     "dailyMinutesDown": {
@@ -717,7 +717,7 @@
     "uptimeYear": "99.99%",
     "time": 173,
     "timeDay": 114,
-    "timeWeek": 128,
+    "timeWeek": 117,
     "timeMonth": 130,
     "timeYear": 194,
     "dailyMinutesDown": {
